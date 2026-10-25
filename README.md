@@ -8,6 +8,8 @@
 
 I build high-performance backend systems, GPU kernels, and profiling tools for machine learning workloads — turning raw traces and hardware measurements into signals engineers can act on.
 
+> **Selected impact:** 95.9% smaller PyTorch/Neuron traces at 68K rows/s · 22.3× CUDA GEMM speedup over naive · 340 pages/min multimodal inference on AMD MI300X · 30% faster login at TD Bank.
+
 ### 📫 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Harkiran11)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harkiran.kps@gmail.com)
@@ -47,6 +49,11 @@ I build high-performance backend systems, GPU kernels, and profiling tools for m
 
 - **TD Bank — Software Engineer Intern** (Jan – Apr 2026): Rebuilt Java Spring Boot identity services (30% faster login), led a zero-downtime security migration cutover across two production sites, and verified 25+ dependent services with automated pytest/JUnit suites.
 - **City of Toronto — IT Trainee, Infrastructure & Platform Services** (Sep – Dec 2025): Built Node.js health telemetry APIs and dashboards for 500 Linux servers; centralized Splunk logging and alerting (35% faster incident resolution).
+
+---
+
+### 🎓 Education
+**McMaster University** — Bachelor of Software Engineering Technology *(Expected April 2027)* · **Centennial College** — Advanced Diploma, Computer Systems Technology *(2024)*
 
 ---
 
