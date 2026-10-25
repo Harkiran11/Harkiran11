@@ -40,14 +40,16 @@
 
   <g transform="translate(928, 48)">
     <rect x="0" y="0" width="204" height="134" rx="12" fill="#ffffff" stroke="#d8e2ec"/>
-    <text x="18" y="26" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.4">ROOFLINE MODEL</text>
+    <text x="18" y="25" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.4">ROOFLINE MODEL</text>
+    <text x="23" y="42" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="8.5">FLOP/s</text>
+    <text x="186" y="121" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="8.5">FLOP / byte</text>
     <line x1="18" y1="108" x2="186" y2="108" stroke="#cbd5e1" stroke-width="1.2"/>
-    <line x1="18" y1="108" x2="18" y2="42" stroke="#cbd5e1" stroke-width="1.2"/>
+    <line x1="18" y1="108" x2="18" y2="38" stroke="#cbd5e1" stroke-width="1.2"/>
     <line x1="18" y1="48" x2="186" y2="48" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4 3"/>
     <line x1="18" y1="108" x2="140" y2="48" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4 3"/>
-    <path d="M 18 102 C 56 98, 78 78, 108 58 S 150 50, 178 48" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-    <circle cx="66" cy="80" r="4.5" fill="#1d4ed8"/>
-    <circle cx="108" cy="58" r="4.5" fill="#0f766e"/>
-    <circle cx="150" cy="51" r="4.5" fill="#d97706"/>
+    <path d="M 18 108 C 40 104, 52 99, 66 93 C 84 85, 95 79, 108 72 C 124 63, 136 58, 150 56 C 162 54, 172 53, 182 52" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="66" cy="93" r="4.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="108" cy="72" r="4.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="150" cy="56" r="4.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
   </g>
 </svg>
