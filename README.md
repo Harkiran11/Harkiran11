@@ -6,7 +6,7 @@
 
 **Software Engineering Technology Student** @ McMaster University · Graduating April 2027
 
-I build high-performance backend systems, GPU kernels, and profiling tools for machine learning workloads — turning raw traces and hardware measurements into software engineers can act on.
+I build high-performance backend systems, GPU kernels, and profiling tools for machine learning workloads — turning raw traces and hardware measurements into signals engineers can act on.
 
 ### 📫 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Harkiran11)
